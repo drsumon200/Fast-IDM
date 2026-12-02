@@ -1,0 +1,4 @@
+Fast IDM EXE and Extension (2026)
+Version: 1.0.0
+Uploaded On GitHub: https://github.com/drsumon200/Fast-IDM
+

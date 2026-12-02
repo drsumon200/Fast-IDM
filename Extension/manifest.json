@@ -1,12 +1,26 @@
 {
   "manifest_version": 3,
   "name": "Universal Download Manager Extension",
-  "version": "2.0",
+  "version": "2.1",
   "description": "Hover over any video (YouTube, Facebook, HTML5) or right-click links to download.",
-  "permissions": ["webRequest", "tabs", "contextMenus"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["webRequest", "tabs", "contextMenus", "nativeMessaging"],
   "host_permissions": ["<all_urls>", "http://127.0.0.1:9876/*"],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "fast-idm@drsumon200",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
   },
   "content_scripts": [
     {
